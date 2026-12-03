@@ -1,0 +1,84 @@
+{
+  "crs": "EPSG:32649",
+  "centerLonLat": [
+    110.51,
+    24.925
+  ],
+  "centerUtm": [
+    450523.88,
+    2756732.31
+  ],
+  "utmBounds": [
+    446939.88,
+    2753148.31,
+    454107.88,
+    2760316.31
+  ],
+  "worldSizeM": 7168.0,
+  "gridSize": 2048,
+  "chunkSizeM": 512.0,
+  "waterLevelAbsoluteM": 117.2,
+  "waterLevelLocalY": 0.0,
+  "minLocalY": -5.443,
+  "maxLocalY": 456.516,
+  "coordinateConvention": {
+    "axes": "+X East, +Y Up, +Z South; DataTexture flipY=false (row 0 = North/-Z)",
+    "rotationY": "Three.js right-handed Y rotation: (cos(a), 0, -sin(a))"
+  },
+  "landmarks": [
+    {
+      "id": "A",
+      "name": "Xingping Ancient Town center",
+      "x": 1965.76,
+      "z": 937.09
+    },
+    {
+      "id": "A1",
+      "name": "Xingping Old Street axis",
+      "x": 1512.86,
+      "z": 503.66
+    },
+    {
+      "id": "A2",
+      "name": "Xingping Old Pier / Rongshutan",
+      "x": 1156.71,
+      "z": 1277.53
+    },
+    {
+      "id": "B",
+      "name": "Huangbu Shoal river center",
+      "x": -813.06,
+      "z": 1436.56
+    },
+    {
+      "id": "B1",
+      "name": "Huangbu Reflection / 20-yuan viewpoint platform",
+      "x": 41.92,
+      "z": 2380.88
+    },
+    {
+      "id": "C",
+      "name": "Jiuma Huashan cliff face center",
+      "x": -1812.14,
+      "z": -1446.17
+    },
+    {
+      "id": "D",
+      "name": "Laozhai Mountain summit",
+      "x": 704.85,
+      "z": 556.18
+    }
+  ],
+  "files": {
+    "heightU16": "terrain_dem.u16",
+    "heightPng16": "terrain_dem_16bit.png",
+    "biomeMask": "biome_mask.png",
+    "buildings": "buildings.json"
+  },
+  "biomeChannels": {
+    "R": "water_and_shoal",
+    "G": "bamboo_and_vegetation",
+    "B": "village_and_roads",
+    "A": "karst_cliff_slope"
+  }
+}

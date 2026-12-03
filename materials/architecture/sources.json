@@ -1,0 +1,124 @@
+{
+  "license": "CC0-1.0",
+  "arm": "Linear R=AO G=roughness B=metalness",
+  "textures": [
+    {
+      "source": "painted_plaster_wall_diff_2k.jpg",
+      "channel": "Diffuse",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+      "md5": "32f4f4e5ded7d20e55e337004d0d9691",
+      "file": "painted_plaster_wall-color.ktx2",
+      "sha256": "e2324484af6526034cf2bab31f21e4e44b167a09af5d965e5a8a95805baae12d",
+      "size": 4242089
+    },
+    {
+      "source": "painted_plaster_wall_nor_gl_2k.jpg",
+      "channel": "nor_gl",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_nor_gl_2k.jpg",
+      "md5": "18faf9f7949aefdb3ae7cef7195cba04",
+      "file": "painted_plaster_wall-normal.ktx2",
+      "sha256": "f73007ee6a1f48e5ad589e707166d0133547cbc86fb88327eaa22beeb898b448",
+      "size": 4942713
+    },
+    {
+      "source": "painted_plaster_wall_arm_2k.jpg",
+      "channel": "arm",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_arm_2k.jpg",
+      "md5": "b66f912016257faa7e71a1530e387545",
+      "file": "painted_plaster_wall-arm.ktx2",
+      "sha256": "cd07583d766e8e454522a87178260a7efc52bc2e98d8ff6780bc57aa3fd7ea32",
+      "size": 3996588
+    },
+    {
+      "source": "grey_roof_tiles_diff_2k.jpg",
+      "channel": "Diffuse",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grey_roof_tiles/grey_roof_tiles_diff_2k.jpg",
+      "md5": "304912638959851b052610a992e05274",
+      "file": "grey_roof_tiles-color.ktx2",
+      "sha256": "f22a0b2b5b2a97f98f14b11cc87d4a38553703ce258344a1a954e6ba25cbc7cc",
+      "size": 813437
+    },
+    {
+      "source": "grey_roof_tiles_nor_gl_2k.jpg",
+      "channel": "nor_gl",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grey_roof_tiles/grey_roof_tiles_nor_gl_2k.jpg",
+      "md5": "6d1ef876fc9750d81c8c8f6008ca0317",
+      "file": "grey_roof_tiles-normal.ktx2",
+      "sha256": "d9d482761bd2e0f54c7f71dff3f22cbad9392883645281f1858a824351ecb190",
+      "size": 4855824
+    },
+    {
+      "source": "grey_roof_tiles_arm_2k.jpg",
+      "channel": "arm",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grey_roof_tiles/grey_roof_tiles_arm_2k.jpg",
+      "md5": "2b4ada8b89e7126d2fe7d72b26134cf5",
+      "file": "grey_roof_tiles-arm.ktx2",
+      "sha256": "4d6d5d8e2dd568c24af29c369d8c9916f0b2982bdea081bff7f1f4aba7fed547",
+      "size": 4504472
+    },
+    {
+      "source": "weathered_brown_planks_diff_2k.jpg",
+      "channel": "Diffuse",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_diff_2k.jpg",
+      "md5": "31317a56abbee4fbf7018d9f41180827",
+      "file": "weathered_brown_planks-color.ktx2",
+      "sha256": "906f9e7f74f8ee6d6c1ccd33f4725da6577531a498fe24554c0d017db2ebdebe",
+      "size": 4924943
+    },
+    {
+      "source": "weathered_brown_planks_nor_gl_2k.jpg",
+      "channel": "nor_gl",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_nor_gl_2k.jpg",
+      "md5": "d6720855901b27dbdd209942f327b795",
+      "file": "weathered_brown_planks-normal.ktx2",
+      "sha256": "0ebdb81e84b889c4a08afc93e3b76db9035f68c9f26ebac00129d21c438be70c",
+      "size": 4716612
+    },
+    {
+      "source": "weathered_brown_planks_arm_2k.jpg",
+      "channel": "arm",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_arm_2k.jpg",
+      "md5": "81d1484978af6d86496418447ece786b",
+      "file": "weathered_brown_planks-arm.ktx2",
+      "sha256": "bd34b03fd325b7090506a86e086a9039e23217c3f81d1b73c612b6b0391de5ba",
+      "size": 4507124
+    }
+  ],
+  "huangbuBoard": {
+    "file": "huangbu-board.webp",
+    "author": "Emitchan",
+    "source": "https://commons.wikimedia.org/wiki/File:RMB20dollarbackscene.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Cropped photo and a duotone engraving derived from the same photograph, with Chinese labels."
+  },
+  "reusedLocal": [
+    {
+      "source": "public/materials/cobblestone_floor_04-color.webp",
+      "file": "cobblestone_floor_04-color.ktx2",
+      "license": "CC0-1.0",
+      "sizePixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "source": "public/materials/rock_face_03-color.webp",
+      "file": "rock_face_03-color.ktx2",
+      "license": "CC0-1.0",
+      "sizePixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "source": "public/materials/rock_face_03-normal.webp",
+      "file": "rock_face_03-normal.ktx2",
+      "license": "CC0-1.0",
+      "sizePixels": [
+        2048,
+        2048
+      ]
+    }
+  ]
+}
